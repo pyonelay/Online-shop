@@ -1,0 +1,6 @@
+{
+  "name": "Pyone Lay",
+  "description": "A premium, ultra-modern online shopping destination with a custom merchandise builder, dynamic inventory management, and immersive interactive retail experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
